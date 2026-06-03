@@ -46,6 +46,8 @@ if uploaded_file and question and api_key and embedding_key:
         st.write(response["answer"])
         st.session_state["chat_history"] = response["chat_history"]
 
+
+# 历史消息处理， 打印用户消息和AI消息
 if "chat_history" in st.session_state:
     with st.expander("历史消息"):
         for i in range(0, len(st.session_state["chat_history"]), 2):
